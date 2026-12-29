@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gather-selector"
+version = "2.0.0"
+description = "GS V2 for single-side reaction record recovery with ReactionT5v2 and RDKit"
+requires-python = ">=3.10"
+readme = "README.md"
+dependencies = ["rdkit==2025.9.6"]
+
+[project.optional-dependencies]
+inference = [
+    "torch==2.8.0",
+    "transformers==4.55.4",
+    "tokenizers==0.21.4",
+    "safetensors==0.6.2",
+    "huggingface-hub==0.36.2",
+]
+
+[project.scripts]
+gather-selector = "gsv2.__main__:main"
+
+[tool.setuptools]
+packages = ["gsv2"]

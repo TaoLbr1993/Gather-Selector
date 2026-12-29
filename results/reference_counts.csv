@@ -1,0 +1,4 @@
+panel,n,parents,total_candidates,covered,v2,forward,retro,v1,forward_ll,retro_ll,both_ll,forward_side,retro_side,roundtrip
+anomachem249,249,246,556,130,114,71,29,64,108,51,90,117,77,103
+frea1000,1000,1000,2278,500,425,285,113,268,415,215,351,431,305,417
+frea_paired1000,1000,200,2056,649,551,278,342,333,542,506,566,535,494,532
